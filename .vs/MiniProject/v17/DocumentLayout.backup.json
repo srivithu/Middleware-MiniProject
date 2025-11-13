@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\srivi\\Documents\\NVQ Level 6\\Semi 2\\Mini Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D79ABC2-B202-46FB-B32B-17C96756EB09}|MyWeb\\MyWeb.csproj|c:\\users\\srivi\\documents\\nvq level 6\\semi 2\\mini project\\myweb\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D79ABC2-B202-46FB-B32B-17C96756EB09}|MyWeb\\MyWeb.csproj|solutionrelative:myweb\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D79ABC2-B202-46FB-B32B-17C96756EB09}|MyWeb\\MyWeb.csproj|c:\\users\\srivi\\documents\\nvq level 6\\semi 2\\mini project\\myweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D79ABC2-B202-46FB-B32B-17C96756EB09}|MyWeb\\MyWeb.csproj|solutionrelative:myweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D79ABC2-B202-46FB-B32B-17C96756EB09}|MyWeb\\MyWeb.csproj|c:\\users\\srivi\\documents\\nvq level 6\\semi 2\\mini project\\myweb\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9D79ABC2-B202-46FB-B32B-17C96756EB09}|MyWeb\\MyWeb.csproj|solutionrelative:myweb\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE91B2BA-3779-4963-9D51-C55C098F566D}|MyApi\\MyApi.csproj|c:\\users\\srivi\\documents\\nvq level 6\\semi 2\\mini project\\myapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BE91B2BA-3779-4963-9D51-C55C098F566D}|MyApi\\MyApi.csproj|solutionrelative:myapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D79ABC2-B202-46FB-B32B-17C96756EB09}|MyWeb\\MyWeb.csproj|c:\\users\\srivi\\documents\\nvq level 6\\semi 2\\mini project\\myweb\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D79ABC2-B202-46FB-B32B-17C96756EB09}|MyWeb\\MyWeb.csproj|solutionrelative:myweb\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\srivi\\Documents\\NVQ Level 6\\Semi 2\\Mini Project\\MyApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MyApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\srivi\\Documents\\NVQ Level 6\\Semi 2\\Mini Project\\MyApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MyApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-07T14:44:27.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\srivi\\Documents\\NVQ Level 6\\Semi 2\\Mini Project\\MyWeb\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "MyWeb\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\srivi\\Documents\\NVQ Level 6\\Semi 2\\Mini Project\\MyWeb\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "MyWeb\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T14:29:38.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\srivi\\Documents\\NVQ Level 6\\Semi 2\\Mini Project\\MyWeb\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "MyWeb\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\srivi\\Documents\\NVQ Level 6\\Semi 2\\Mini Project\\MyWeb\\Controllers\\UserController.cs",
+              "RelativeToolTip": "MyWeb\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAMwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T13:59:59.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\srivi\\Documents\\NVQ Level 6\\Semi 2\\Mini Project\\MyWeb\\Program.cs",
+              "RelativeDocumentMoniker": "MyWeb\\Program.cs",
+              "ToolTip": "C:\\Users\\srivi\\Documents\\NVQ Level 6\\Semi 2\\Mini Project\\MyWeb\\Program.cs",
+              "RelativeToolTip": "MyWeb\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T13:53:51.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\srivi\\Documents\\NVQ Level 6\\Semi 2\\Mini Project\\MyWeb\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "MyWeb\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\srivi\\Documents\\NVQ Level 6\\Semi 2\\Mini Project\\MyWeb\\Models\\Student.cs",
+              "RelativeToolTip": "MyWeb\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T13:52:40.442Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
